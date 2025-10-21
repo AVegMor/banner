@@ -1,0 +1,27 @@
+ * {
+    margin: 0;
+    padding: 0;
+}
+
+.banner {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    animation: cambiarFondo 20s infinite;
+}
+
+@keyframes cambiarFondo {
+    0%, 25% {
+        background-image: url("../images/bosque1.png");
+    }
+    26%, 49% {
+        background-image: url("../images/bosque2.png");
+    }
+    50%, 75% {
+        background-image: url("../images/bosque3.png");
+    }
+    76%, 100% {
+        background-image: url("../images/bosque4.png");
+    }
+}
